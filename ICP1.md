@@ -22,17 +22,16 @@ The following steps were performed to complete the exercise
 
 2) Loaded one of the datasets into HDFS using the below commands
 
-![](https://raw.githubusercontent.com/DharaniMuli/BigDataProgramming/master/images/cmd1.JPG)
+![](https://raw.githubusercontent.com/pavankotas/BigDataProgramming/master/ICP1/images/Commands.png)
 
-![](https://raw.githubusercontent.com/DharaniMuli/BigDataProgramming/master/images/cmd2.JPG)
 
 3) The other dataset is appended to the first file using below command
 
-![](https://raw.githubusercontent.com/DharaniMuli/BigDataProgramming/master/images/cmd3.JPG)
+![](https://raw.githubusercontent.com/pavankotas/BigDataProgramming/master/ICP1/images/Commands.png)
 
 4) Finally using Hue we displayed the data.
 
-![](https://raw.githubusercontent.com/DharaniMuli/BigDataProgramming/master/images/hue.JPG)
+![](https://raw.githubusercontent.com/pavankotas/BigDataProgramming/master/ICP1/images/Hue.png)
 
 **Learning Outcomes**
 1) Understood the importance of cloudera.
