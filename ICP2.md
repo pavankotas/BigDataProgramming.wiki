@@ -31,7 +31,7 @@ Output:
 
 
 ## My Learning Outcomes:
-* Today's class helped me to learning writing map-reduce in the java and also learned how to execute java mapreduce code in intelliJ.
+* From the class I am able to understand how to function map reduce tasks and execute them.
 
 ## Team:
 * Dharani Muli
