@@ -34,6 +34,6 @@ Output:
 * Today's class helped me to learning writing map-reduce in the java and also learned how to execute java mapreduce code in intelliJ.
 
 ## Team:
-Dharani Muli
-Chakra Pavan Kumar Kota
-Teja Devarapalli
+* Dharani Muli
+* Chakra Pavan Kumar Kota
+* Teja Devarapalli
