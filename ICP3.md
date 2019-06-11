@@ -10,11 +10,11 @@ Create a Map-Reduce Program to perform the task of matrix multiplication.
 
 **Local Input and Output files:**
 
-![](https://raw.githubusercontent.com/DharaniMuli/BigDataProgramming/master/ICP-3/Images/1.PNG)
+![](https://raw.githubusercontent.com/pavankotas/BigDataProgramming/master/ICP3/Images/1.PNG)
 
-![](https://raw.githubusercontent.com/DharaniMuli/BigDataProgramming/master/ICP-3/Images/2.PNG)
+![](https://raw.githubusercontent.com/pavankotas/BigDataProgramming/master/ICP3/Images/2.PNG)
 
-![](https://raw.githubusercontent.com/DharaniMuli/BigDataProgramming/master/ICP-3/Images/3.PNG)
+![](https://raw.githubusercontent.com/pavankotas/BigDataProgramming/master/ICP3/Images/3.PNG)
 
 ## Configurations/ steps followed:
 1. Opened intelliJ in cloud era using command "./idea.sh" by moving into bin folder of the intelliJ.
