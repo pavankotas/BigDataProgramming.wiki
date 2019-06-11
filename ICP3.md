@@ -42,8 +42,7 @@ Create a Map-Reduce Program to perform the task of matrix multiplication.
 
 ## My Learning Outcomes
 
-In today's lesson I got the fair idea of how to split given problem into map and reduce program by observing few examples matrix multiplication , BFS and DFS. 
-
+From this exercise I got hands on in implementing mathematical functions in map reduce. BFS and DFS concepts were revisited and effort was put in to implement it is map reduce
 
 ## References:
 https://archive.cloudera.com/cdh5/cdh/5/hadoop/hadoop-project-dist/hadoop-hdfs/HDFSCommands.html
