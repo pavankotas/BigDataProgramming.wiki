@@ -16,15 +16,6 @@ Create a Map-Reduce Program to perform the task of matrix multiplication.
 
 ![](https://raw.githubusercontent.com/DharaniMuli/BigDataProgramming/master/ICP-3/Images/3.PNG)
 
-**Hdfs output files:**
-
-![](https://raw.githubusercontent.com/DharaniMuli/BigDataProgramming/master/ICP-3/Images/5.PNG)
-
-![](https://raw.githubusercontent.com/DharaniMuli/BigDataProgramming/master/ICP-3/Images/4.PNG)
-
-![](https://raw.githubusercontent.com/DharaniMuli/BigDataProgramming/master/ICP-3/Images/6.PNG)
-
-
 ## Configurations/ steps followed:
 1. Opened intelliJ in cloud era using command "./idea.sh" by moving into bin folder of the intelliJ.
 2. Opened code given by instructor and edited with the my matrix code and performed configuration.
