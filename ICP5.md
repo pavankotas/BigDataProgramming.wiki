@@ -9,22 +9,24 @@
 ## Part-1:
 ### Steps followed:
 
-1. Created Database ""
+1. Created Database "ICP5"
 
-![](https://raw.githubusercontent.com/DharaniMuli/BigDataProgramming/master/ICP-5/Images/part-1/2.PNG)
+2. Created table name "studentexport" and inserted data into it.
 
+![](https://raw.githubusercontent.com/pavankotas/BigDataProgramming/master/ICP5/Images/ExportHDFS2Sql-1.PNG)
 
-2. Created table name "" and inserted data into it.
-
-![](https://raw.githubusercontent.com/DharaniMuli/BigDataProgramming/master/ICP-5/Images/part-1/4.PNG)
+![](https://raw.githubusercontent.com/pavankotas/BigDataProgramming/master/ICP5/Images/ExportHDFS2Sql-4.PNG)
 
 3. Inserted same data into Hadoop using sqoop "Import" command
 
-![](https://raw.githubusercontent.com/DharaniMuli/BigDataProgramming/master/ICP-5/Images/part-1/5.PNG)
+![](https://raw.githubusercontent.com/pavankotas/BigDataProgramming/master/ICP5/Images/ImportSql2HDFS.PNG)
+
+![](https://raw.githubusercontent.com/pavankotas/BigDataProgramming/master/ICP5/Images/ExportHDFS2Sql-3.PNG)
+
 
 4. Exported same data from Hadoop into SQL using sqoop "Export" command.
 
-![](https://raw.githubusercontent.com/DharaniMuli/BigDataProgramming/master/ICP-5/Images/part-1/8.PNG)
+![](https://raw.githubusercontent.com/pavankotas/BigDataProgramming/master/ICP5/Images/ImportSql2HDFS-Output.PNG)
 
 ## Part-2:
 ### Steps followed:
