@@ -47,18 +47,25 @@
 
 ## Part-3
 
+1) Used the shakespeare dataset for the query
 ![](https://raw.githubusercontent.com/pavankotas/BigDataProgramming/master/ICP5/Images/Part3-1.PNG)
 
+2) Created tables that loads the dataset and saves the content as words.
 ![](https://raw.githubusercontent.com/pavankotas/BigDataProgramming/master/ICP5/Images/Part3-2.PNG)
 
 ![](https://raw.githubusercontent.com/pavankotas/BigDataProgramming/master/ICP5/Images/Part3-3.PNG)
 
+3) Here we used the compute statistics functionality provided in hive. This returns the stats about the word_count table which is shown below
 ![](https://raw.githubusercontent.com/pavankotas/BigDataProgramming/master/ICP5/Images/Part3-4.PNG)
 
+4) Using HQL a pattern match is applied to the word_Count table.
 ![](https://raw.githubusercontent.com/pavankotas/BigDataProgramming/master/ICP5/Images/Part3-5.PNG)
 
 ## My Learning Outcomes
+Sqoop is one of the more fascinating tool that I have learning from this ICP.
+In day to day data mining and data analysis tasks we often need to use frameworks like hdfs and relational databases. In such scenarios to achieve the best of the both worlds tool like sqoop is very crucial. From this exercise I had hands on experience is using the tool.
 
+Another thing that I have learnt and understood more was the HQL (Hive Quer Language).
 
 ## Team:
 
