@@ -11,41 +11,51 @@
 
 1. Created Database "ICP5", table "student" and inserted data into it.
 
-![](https://raw.githubusercontent.com/pavankotas/BigDataProgramming/master/ICP5/Images/ExportHDFS2Sql-0.PNG)
+![](https://raw.githubusercontent.com/pavankotas/BigDataProgramming/master/ICP5/Images/ExportHDFS2Sql.PNG)
 
-2. Created 
 
-![](https://raw.githubusercontent.com/pavankotas/BigDataProgramming/master/ICP5/Images/ExportHDFS2Sql-0.PNG)
+![](https://raw.githubusercontent.com/pavankotas/BigDataProgramming/master/ICP5/Images/ExportHDFS2Sql-1.PNG)
 
-![](https://raw.githubusercontent.com/pavankotas/BigDataProgramming/master/ICP5/Images/ExportHDFS2Sql-4.PNG)
-
-3. Inserted same data into Hadoop using sqoop "Import" command
-
-![](https://raw.githubusercontent.com/pavankotas/BigDataProgramming/master/ICP5/Images/ImportSql2HDFS.PNG)
+![](https://raw.githubusercontent.com/pavankotas/BigDataProgramming/master/ICP5/Images/ExportHDFS2Sql-2.PNG)
 
 ![](https://raw.githubusercontent.com/pavankotas/BigDataProgramming/master/ICP5/Images/ExportHDFS2Sql-3.PNG)
 
+![](https://raw.githubusercontent.com/pavankotas/BigDataProgramming/master/ICP5/Images/ExportHDFS2Sql-4.PNG)
 
-4. Exported same data from Hadoop into SQL using sqoop "Export" command.
+![](https://raw.githubusercontent.com/pavankotas/BigDataProgramming/master/ICP5/Images/ImportSql2HDFS.PNG)
 
 ![](https://raw.githubusercontent.com/pavankotas/BigDataProgramming/master/ICP5/Images/ImportSql2HDFS-Output.PNG)
 
 ## Part-2:
 ### Steps followed:
 
-1. Created table name "" and inserted data into it.
 
-![](https://raw.githubusercontent.com/DharaniMuli/BigDataProgramming/master/ICP-5/Images/part-1/4.PNG)
+![](https://raw.githubusercontent.com/pavankotas/BigDataProgramming/master/ICP5/Images/Part2-1.PNG)
 
-3. Inserted same data into Hive using sqoop "Import" command
 
-![](https://raw.githubusercontent.com/DharaniMuli/BigDataProgramming/master/ICP-5/Images/part-1/5.PNG)
+![](https://raw.githubusercontent.com/pavankotas/BigDataProgramming/master/ICP5/Images/Part2-2.PNG)
 
-4. Exported same data from Hive into SQL using sqoop "Export" command.
+![](https://raw.githubusercontent.com/pavankotas/BigDataProgramming/master/ICP5/Images/Part2-3.PNG)
 
-![](https://raw.githubusercontent.com/DharaniMuli/BigDataProgramming/master/ICP-5/Images/part-1/8.PNG)
+
+![](https://raw.githubusercontent.com/pavankotas/BigDataProgramming/master/ICP5/Images/Part2-4.PNG)
+![](https://raw.githubusercontent.com/pavankotas/BigDataProgramming/master/ICP5/Images/Part2-5.PNG)
+
+
+![](https://raw.githubusercontent.com/pavankotas/BigDataProgramming/master/ICP5/Images/Part2-6.PNG)
+
 
 ## Part-3
+
+![](https://raw.githubusercontent.com/pavankotas/BigDataProgramming/master/ICP5/Images/Part3-1.PNG)
+
+![](https://raw.githubusercontent.com/pavankotas/BigDataProgramming/master/ICP5/Images/Part3-2.PNG)
+
+![](https://raw.githubusercontent.com/pavankotas/BigDataProgramming/master/ICP5/Images/Part3-3.PNG)
+
+![](https://raw.githubusercontent.com/pavankotas/BigDataProgramming/master/ICP5/Images/Part3-4.PNG)
+
+![](https://raw.githubusercontent.com/pavankotas/BigDataProgramming/master/ICP5/Images/Part3-5.PNG)
 
 ## My Learning Outcomes
 
