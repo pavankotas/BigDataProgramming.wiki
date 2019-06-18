@@ -9,11 +9,13 @@
 ## Part-1:
 ### Steps followed:
 
-1. Created Database "ICP5"
+1. Created Database "ICP5", table "student" and inserted data into it.
 
-2. Created table name "studentexport" and inserted data into it.
+![](https://raw.githubusercontent.com/pavankotas/BigDataProgramming/master/ICP5/Images/ExportHDFS2Sql-0.PNG)
 
-![](https://raw.githubusercontent.com/pavankotas/BigDataProgramming/master/ICP5/Images/ExportHDFS2Sql-1.PNG)
+2. Created 
+
+![](https://raw.githubusercontent.com/pavankotas/BigDataProgramming/master/ICP5/Images/ExportHDFS2Sql-0.PNG)
 
 ![](https://raw.githubusercontent.com/pavankotas/BigDataProgramming/master/ICP5/Images/ExportHDFS2Sql-4.PNG)
 
