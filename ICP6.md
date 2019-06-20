@@ -18,11 +18,11 @@
 ![](https://raw.githubusercontent.com/pavankotas/BigDataProgramming/master/ICP6/Images/12.PNG)
 
 ## My Learning Outcomes
-Sqoop is one of the more fascinating tool that I have learning from this ICP.
-In day to day data mining and data analysis tasks we often need to use frameworks like hdfs and relational databases. In such scenarios to achieve the best of the both worlds tool like sqoop is very crucial. From this exercise I had hands on experience is using the tool.
+Solr builds on Lucene, an open source Java library that provides indexing and search technology, as well as spellchecking, hit highlighting and advanced analysis/tokenization capabilities. Both Solr and Lucene are managed by the Apache Software Foundation 
 
-Another thing that I have learnt and understood more was the HQL (Hive Quer Language).
+I have used Solr to execute the queries on the datasets provided. The search result seemed to be very fast due to its indexing mechanism.
 
+The commands to create the collections and configuration seemed to be tedious but overall it is a good tool to explore and use.
 ## Team:
 
 * Dharani Muli
