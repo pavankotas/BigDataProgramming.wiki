@@ -19,6 +19,8 @@ As part of Bonus I have implemented wildcard search, fuzzy search and proximity 
 
 ![](https://raw.githubusercontent.com/pavankotas/BigDataProgramming/master/ICP6/Images/11.PNG)
 ![](https://raw.githubusercontent.com/pavankotas/BigDataProgramming/master/ICP6/Images/12.PNG)
+![](https://raw.githubusercontent.com/pavankotas/BigDataProgramming/master/ICP6/Images/13.PNG)
+
 
 ## My Learning Outcomes
 Solr builds on Lucene, an open source Java library that provides indexing and search technology, as well as spellchecking, hit highlighting and advanced analysis/tokenization capabilities. Both Solr and Lucene are managed by the Apache Software Foundation 
