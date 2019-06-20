@@ -2,6 +2,10 @@
 
 ## Problem Statements:
 
+* By using the given data sets perform the 10 queries in the lucene-solr by uploading data sets given by instrucutor.
+
+## Configurations/ steps followed:
+
 From the datasets provided I have executed the following queries below:
 
 ![](https://raw.githubusercontent.com/pavankotas/BigDataProgramming/master/ICP6/Images/1.PNG)
