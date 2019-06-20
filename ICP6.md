@@ -6,7 +6,7 @@
 
 ## Configurations/ steps followed:
 
-From the datasets provided I have executed the following queries below:
+From the datasets provided I have executed the following queries:
 
 ![](https://raw.githubusercontent.com/pavankotas/BigDataProgramming/master/ICP6/Images/1.PNG)
 ![](https://raw.githubusercontent.com/pavankotas/BigDataProgramming/master/ICP6/Images/2.PNG)
