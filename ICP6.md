@@ -2,7 +2,7 @@
 
 ## Problem Statements:
 
-
+From the datasets provided I have executed the following queries below:
 
 ![](https://raw.githubusercontent.com/pavankotas/BigDataProgramming/master/ICP6/Images/1.PNG)
 ![](https://raw.githubusercontent.com/pavankotas/BigDataProgramming/master/ICP6/Images/2.PNG)
@@ -14,6 +14,9 @@
 ![](https://raw.githubusercontent.com/pavankotas/BigDataProgramming/master/ICP6/Images/8.PNG)
 ![](https://raw.githubusercontent.com/pavankotas/BigDataProgramming/master/ICP6/Images/9.PNG)
 ![](https://raw.githubusercontent.com/pavankotas/BigDataProgramming/master/ICP6/Images/10.PNG)
+
+As part of Bonus I have implemented wildcard search, fuzzy search and proximity search.
+
 ![](https://raw.githubusercontent.com/pavankotas/BigDataProgramming/master/ICP6/Images/11.PNG)
 ![](https://raw.githubusercontent.com/pavankotas/BigDataProgramming/master/ICP6/Images/12.PNG)
 
