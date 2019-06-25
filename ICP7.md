@@ -31,7 +31,7 @@ From the datasets provided I have executed the following queries:
 
 
 As part of Bonus I have implemented user defined function that converts text to CamelCase string
-![](https://raw.githubusercontent.com/pavankotas/BigDataProgramming/master/ICP7/images/Screenshot%20(243).png)
+![](https://raw.githubusercontent.com/pavankotas/BigDataProgramming/master/ICP7/images/Screenshot%20(244).png)
 ![](https://raw.githubusercontent.com/pavankotas/BigDataProgramming/master/ICP7/images/Screenshot%20(242).png)
 
 
