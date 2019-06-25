@@ -34,7 +34,10 @@ As part of Bonus I have implemented user defined function that converts text to 
 ![](https://raw.githubusercontent.com/pavankotas/BigDataProgramming/master/ICP7/images/Screenshot%20(244).png)
 ![](https://raw.githubusercontent.com/pavankotas/BigDataProgramming/master/ICP7/images/Screenshot%20(242).png)
 
-
+![](https://raw.githubusercontent.com/DharaniMuli/BigDataProgramming/master/ICP-7/extracredit/Keyspace1.PNG)
+![](https://raw.githubusercontent.com/DharaniMuli/BigDataProgramming/master/ICP-7/extracredit/alterkeyspace.PNG)
+![](https://raw.githubusercontent.com/DharaniMuli/BigDataProgramming/master/ICP-7/extracredit/drop.PNG)
+![](https://raw.githubusercontent.com/DharaniMuli/BigDataProgramming/master/ICP-7/extracredit/dropkeyspace.PNG)
 
 ## My Learning Outcomes
 As part of the exercise I have created UDF in cassandra, loaded data into the tables, created Keyspaces, executed DDL and DML commands 
