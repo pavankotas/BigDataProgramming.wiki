@@ -1,4 +1,4 @@
-# In Class Programming 1 for Module_2
+# Module2_ICP1
 
 ## Problem Statements:
 
