@@ -140,7 +140,7 @@ Looking at the word count exampleabove, count the frequency of characters Implem
 
 ## My Learning Outcomes
 
-I understood hoe spark works. Also learned how write scala program to perform mapreduce functionality. Applied few transformation functions and actions on the given code.
+I understood how spark works. Also learned how write scala program to perform mapreduce functionality. Applied few transformation functions and actions on the given code.
 
 ## References:
 * https://stdatalabs.com/2017/02/mapreduce-vs-spark-secondary-sor/
