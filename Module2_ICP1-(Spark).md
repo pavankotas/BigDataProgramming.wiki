@@ -113,7 +113,7 @@ _2. Take._
 
 ## Part-2
 
-**Input: **
+**Input:**
 ![](https://raw.githubusercontent.com/DharaniMuli/BigDataProgramming/master/Module_2/ICP_1/Images/part1input.jpg)
 
 **Code:**
@@ -145,6 +145,9 @@ Looking at the word count exampleabove, count the frequency of characters Implem
 ## My Learning Outcomes
 
 I understood how spark works. Also learned how write scala program to perform mapreduce functionality. Applied few transformation functions and actions on the given code.
+
+##Video Submission:
+
 
 ## References:
 * https://stdatalabs.com/2017/02/mapreduce-vs-spark-secondary-sor/
