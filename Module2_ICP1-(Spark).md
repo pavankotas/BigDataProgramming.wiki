@@ -148,6 +148,7 @@ I understood how spark works. Also learned how write scala program to perform ma
 
 ##Video Submission:
 
+https://youtu.be/wXbmdQQNx2k
 
 ## References:
 * https://stdatalabs.com/2017/02/mapreduce-vs-spark-secondary-sor/
