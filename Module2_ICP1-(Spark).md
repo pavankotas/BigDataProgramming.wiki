@@ -113,11 +113,15 @@ _2. Take._
 
 ## Part-2
 
-**Input:**
+**Input: **
+![](https://raw.githubusercontent.com/DharaniMuli/BigDataProgramming/master/Module_2/ICP_1/Images/part1input.PNG)
 
 **Code:**
+![](https://raw.githubusercontent.com/DharaniMuli/BigDataProgramming/master/Module_2/ICP_1/Images/part2code.PNG)
 
 **Output:**
+![](https://raw.githubusercontent.com/DharaniMuli/BigDataProgramming/master/Module_2/ICP_1/Images/part2ouput.PNG)
+
 
 
 **_Bonus: _**
