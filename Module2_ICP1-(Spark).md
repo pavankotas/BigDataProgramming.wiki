@@ -114,13 +114,13 @@ _2. Take._
 ## Part-2
 
 **Input:**
-![](https://raw.githubusercontent.com/DharaniMuli/BigDataProgramming/master/Module_2/ICP_1/Images/part1input.jpg)
+![](https://raw.githubusercontent.com/pavankotas/BigDataProgramming/master/ICP2-1/ICP/Images/1.PNG)
 
 **Code:**
-![](https://raw.githubusercontent.com/DharaniMuli/BigDataProgramming/master/Module_2/ICP_1/Images/part2code.jpg)
+![](https://raw.githubusercontent.com/pavankotas/BigDataProgramming/master/ICP2-1/ICP/Images/0.PNG)
 
 **Output:**
-![](https://raw.githubusercontent.com/DharaniMuli/BigDataProgramming/master/Module_2/ICP_1/Images/part2ouput.jpg)
+![](https://raw.githubusercontent.com/pavankotas/BigDataProgramming/master/ICP2-1/ICP/Images/2.PNG)
 
 
 
