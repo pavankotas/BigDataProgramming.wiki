@@ -14,29 +14,40 @@
 1. Apply the basic queries related to Joins and aggregate functions (at least 2)
 1. Write a query to fetch 13th Row in the dataset. 
 
-### Bonus: Write aparseLinemethod to split the comma-delimited row and create a Data frame
+### Bonus: 
+Write aparseLinemethod to split the comma-delimited row and create a Data frame
 
 ### Load Data
 
-![](https://raw.githubusercontent.com/pavankotas/BigDataProgramming/master/ICP2-3/SparkSql/Images/1.PNG)
-
 ![](https://raw.githubusercontent.com/pavankotas/BigDataProgramming/master/ICP2-3/SparkSql/Images/2.PNG)
+
+![](https://raw.githubusercontent.com/pavankotas/BigDataProgramming/master/ICP2-3/SparkSql/Images/1.PNG)
 
 **_`1. Input`_**
 
 ![](https://raw.githubusercontent.com/pavankotas/BigDataProgramming/master/ICP2-3/SparkSql/Images/input.png)
 
-**_`Output`_**
+**_`Output1`_**
 
 ![](https://raw.githubusercontent.com/pavankotas/BigDataProgramming/master/ICP2-3/SparkSql/Images/3.PNG)
 
+**_`Output2`_**
+
 ![](https://raw.githubusercontent.com/pavankotas/BigDataProgramming/master/ICP2-3/SparkSql/Images/4.PNG)
+
+**_`Output3`_**
 
 ![](https://raw.githubusercontent.com/pavankotas/BigDataProgramming/master/ICP2-3/SparkSql/Images/5.PNG)
 
+**_`Output4`_**
+
 ![](https://raw.githubusercontent.com/pavankotas/BigDataProgramming/master/ICP2-3/SparkSql/Images/6.PNG)
 
+**_`Output5`_**
+
 ![](https://raw.githubusercontent.com/pavankotas/BigDataProgramming/master/ICP2-3/SparkSql/Images/7.PNG)
+
+**_`Output6`_**
 
 ![](https://raw.githubusercontent.com/pavankotas/BigDataProgramming/master/ICP2-3/SparkSql/Images/8.PNG)
 
