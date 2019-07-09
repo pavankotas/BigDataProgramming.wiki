@@ -10,68 +10,35 @@
 1. Use Groupby Query based ontreatment.
 
 
-![](https://raw.githubusercontent.com/DharaniMuli/BigDataProgramming/master/Module_2/ICP_3/Images/Load.PNG)
-
-![](https://raw.githubusercontent.com/DharaniMuli/BigDataProgramming/master/Module_2/ICP_3/Images/output.PNG)
-
-**_`1. Input`_**
-
-![](https://raw.githubusercontent.com/DharaniMuli/BigDataProgramming/master/Module_2/ICP_3/Images/dup1.PNG)
-
-**_`Output`_**
-
-![](https://raw.githubusercontent.com/DharaniMuli/BigDataProgramming/master/Module_2/ICP_3/Images/dup2.PNG)
-
-**_`2. Input`_**
-
-![](https://raw.githubusercontent.com/DharaniMuli/BigDataProgramming/master/Module_2/ICP_3/Images/union.PNG)
-
-**_`Output`_**
-
-![](https://raw.githubusercontent.com/DharaniMuli/BigDataProgramming/master/Module_2/ICP_3/Images/union1.PNG)
-
-**_`3. Input`_**
-
-![](https://raw.githubusercontent.com/DharaniMuli/BigDataProgramming/master/Module_2/ICP_3/Images/group.PNG)
-
-**_`Output`_**
-
-![](https://raw.githubusercontent.com/DharaniMuli/BigDataProgramming/master/Module_2/ICP_3/Images/group1.PNG)
-
-
-
 ### Part-2
 1. Apply the basic queries related to Joins and aggregate functions (at least 2)
 1. Write a query to fetch 13th Row in the dataset. 
 
+### Bonus: Write aparseLinemethod to split the comma-delimited row and create a Data frame
+
+### Load Data
+
+![](https://raw.githubusercontent.com/pavankotas/BigDataProgramming/master/ICP2-3/SparkSql/Images/1.PNG)
+
+![](https://raw.githubusercontent.com/pavankotas/BigDataProgramming/master/ICP2-3/SparkSql/Images/2.PNG)
 
 **_`1. Input`_**
 
-![](https://raw.githubusercontent.com/DharaniMuli/BigDataProgramming/master/Module_2/ICP_3/Images/join1.PNG)
-
-**_`Output`_**
-![](https://raw.githubusercontent.com/DharaniMuli/BigDataProgramming/master/Module_2/ICP_3/Images/joinresl1.PNG)
-
-**_`2. Input`_**
-
-![](https://raw.githubusercontent.com/DharaniMuli/BigDataProgramming/master/Module_2/ICP_3/Images/join2.PNG)
+![](https://raw.githubusercontent.com/pavankotas/BigDataProgramming/master/ICP2-3/SparkSql/Images/input.png)
 
 **_`Output`_**
 
-![](https://raw.githubusercontent.com/DharaniMuli/BigDataProgramming/master/Module_2/ICP_3/Images/joinresl2.PNG)
+![](https://raw.githubusercontent.com/pavankotas/BigDataProgramming/master/ICP2-3/SparkSql/Images/3.PNG)
 
+![](https://raw.githubusercontent.com/pavankotas/BigDataProgramming/master/ICP2-3/SparkSql/Images/4.PNG)
 
-**_`3. Input`_**
+![](https://raw.githubusercontent.com/pavankotas/BigDataProgramming/master/ICP2-3/SparkSql/Images/5.PNG)
 
-![](https://raw.githubusercontent.com/DharaniMuli/BigDataProgramming/master/Module_2/ICP_3/Images/row.PNG)
+![](https://raw.githubusercontent.com/pavankotas/BigDataProgramming/master/ICP2-3/SparkSql/Images/6.PNG)
 
-**_`Output`_**
+![](https://raw.githubusercontent.com/pavankotas/BigDataProgramming/master/ICP2-3/SparkSql/Images/7.PNG)
 
-![](https://raw.githubusercontent.com/DharaniMuli/BigDataProgramming/master/Module_2/ICP_3/Images/row1.PNG)
-
-### Bonus
-
-![](https://raw.githubusercontent.com/DharaniMuli/BigDataProgramming/master/Module_2/ICP_3/Images/bonus.PNG)
+![](https://raw.githubusercontent.com/pavankotas/BigDataProgramming/master/ICP2-3/SparkSql/Images/8.PNG)
 
 
 ## My Learning Outcomes
