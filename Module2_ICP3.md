@@ -51,6 +51,9 @@ Write aparseLinemethod to split the comma-delimited row and create a Data frame
 
 ![](https://raw.githubusercontent.com/pavankotas/BigDataProgramming/master/ICP2-3/SparkSql/Images/8.PNG)
 
+### Bonus
+
+![](https://raw.githubusercontent.com/DharaniMuli/BigDataProgramming/master/Module_2/ICP_3/Images/bonus.PNG)
 
 ## My Learning Outcomes
 
