@@ -2,66 +2,53 @@
 
 ## Problem Statements:
 
-### Part –1:
-1. Import the dataset and create data framesdirectly on import. 
-1. Save data to file.
-1. Check for Duplicate records in the dataset.
-1. Apply Union operation on the dataset and order the output by CountryName alphabetically. 
-1. Use Groupby Query based ontreatment.
-
-
-### Part-2
-1. Apply the basic queries related to Joins and aggregate functions (at least 2)
-1. Write a query to fetch 13th Row in the dataset. 
-
-### Bonus: 
-Write aparseLinemethod to split the comma-delimited row and create a Data frame
-
-### Load Data
-
-![](https://raw.githubusercontent.com/pavankotas/BigDataProgramming/master/ICP2-3/SparkSql/Images/2.PNG)
-
-![](https://raw.githubusercontent.com/pavankotas/BigDataProgramming/master/ICP2-3/SparkSql/Images/1.PNG)
+### Part-1
+1. Spark Streaming using log file generator. Use the instructions in the slides
 
 **_`1. Input`_**
 
-![](https://raw.githubusercontent.com/pavankotas/BigDataProgramming/master/ICP2-3/SparkSql/Images/input.png)
+![](https://raw.githubusercontent.com/pavankotas/BigDataProgramming/master/ICP2-4/Images/1.PNG)
 
-**_`Output1`_**
+![](https://raw.githubusercontent.com/pavankotas/BigDataProgramming/master/ICP2-4/Images/2.PNG)
 
-![](https://raw.githubusercontent.com/pavankotas/BigDataProgramming/master/ICP2-3/SparkSql/Images/3.PNG)
 
-**_`Output2`_**
 
-![](https://raw.githubusercontent.com/pavankotas/BigDataProgramming/master/ICP2-3/SparkSql/Images/4.PNG)
 
-**_`Output3`_**
+**_`Output`_**
 
-![](https://raw.githubusercontent.com/pavankotas/BigDataProgramming/master/ICP2-3/SparkSql/Images/5.PNG)
+![](https://raw.githubusercontent.com/pavankotas/BigDataProgramming/master/ICP2-4/Images/4.PNG)
 
-**_`Output4`_**
+![](https://raw.githubusercontent.com/pavankotas/BigDataProgramming/master/ICP2-4/Images/5.PNG)
 
-![](https://raw.githubusercontent.com/pavankotas/BigDataProgramming/master/ICP2-3/SparkSql/Images/6.PNG)
 
-**_`Output5`_**
 
-![](https://raw.githubusercontent.com/pavankotas/BigDataProgramming/master/ICP2-3/SparkSql/Images/7.PNG)
+### Part-2
+1. Write a spark word count program of Spark Streaming received from a data server listening on a TCP socket
 
-**_`Output6`_**
 
-![](https://raw.githubusercontent.com/pavankotas/BigDataProgramming/master/ICP2-3/SparkSql/Images/8.PNG)
+**_`1. Input`_**
 
-### Bonus
+![](https://raw.githubusercontent.com/pavankotas/BigDataProgramming/master/ICP2-4/Images/2.PNG)
 
-![](https://raw.githubusercontent.com/DharaniMuli/BigDataProgramming/master/Module_2/ICP_3/Images/bonus.PNG)
+**_`Output`_**
+![](https://raw.githubusercontent.com/pavankotas/BigDataProgramming/master/ICP2-4/Images/6.PNG)
+
+![](https://raw.githubusercontent.com/pavankotas/BigDataProgramming/master/ICP2-4/Images/7.PNG)
+
+### Bonus: 
+Spark Streaming for Character Frequency using TCP Socket. Perform windows operation by specifying length/interval and Join operations.
+
+![](https://raw.githubusercontent.com/pavankotas/BigDataProgramming/master/ICP2-4/Images/3.PNG)
+
+![](https://raw.githubusercontent.com/pavankotas/BigDataProgramming/master/ICP2-4/Images/10.PNG)
+
 
 ## My Learning Outcomes
 
-Data frames,Construction of Data Frames,SparkSQL,Transformation,Basic Commands on Data frames, Basic commands of SQL on Data frames
-
+Gained knowledge on spark streaming and spark windows operations
 
 ## References:
-* https://spark.apache.org/docs/latest/sql-programming-guide.html
-* https://spark.apache.org/docs/2.2.0/sql-programming-guide.html
-* https://www.tutorialspoint.com/spark_sql/spark_sql_dataframes.htm
-* https://spark.apache.org/docs/1.6.3/api/java/org/apache/spark/sql/DataFrame.html
+* https://umkc.box.com/s/gg5xy77kaepawu3ewelzqojyjjg7fe2e
+* https://spark.apache.org/docs/2.2.0/streaming-programming-guide.html
+* https://www.edureka.co/blog/spark-streaming/
+* https://github.com/rsanchez-wsu/jfiles/wiki/Windows-10-Telnet-&-NetCat
