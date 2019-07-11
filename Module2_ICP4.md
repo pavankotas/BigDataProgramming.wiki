@@ -30,10 +30,12 @@
 
 ![](https://raw.githubusercontent.com/pavankotas/BigDataProgramming/master/ICP2-4/Images/2.PNG)
 
+![](https://raw.githubusercontent.com/pavankotas/BigDataProgramming/master/ICP2-4/Images/7.PNG)
+
 **_`Output`_**
 ![](https://raw.githubusercontent.com/pavankotas/BigDataProgramming/master/ICP2-4/Images/6.PNG)
 
-![](https://raw.githubusercontent.com/pavankotas/BigDataProgramming/master/ICP2-4/Images/7.PNG)
+
 
 ### Bonus: 
 Spark Streaming for Character Frequency using TCP Socket. Perform windows operation by specifying length/interval and Join operations.
