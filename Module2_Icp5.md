@@ -1,13 +1,9 @@
 # In Class Programming 5 for Module_2
 
 ### Configurations/ steps followed:
-**_`1. Download first 3 packages in jar from below link.`_**
+**_`1. Download first 3 packages in jar.`_**
 
-https://spark-packages.org/package/graphframes/graphframes
-
-Now copy and paste it in your spark jar folder.
-
-**_`2.Run below command for Scala`_**
+**_`2.Ran below command for Scala to check if we successfully installed jar files or not`_**
 
 Spark-shell -–packages graphframes:graphframes:0.6.0-spark2.3-s_2.11
 
@@ -17,7 +13,7 @@ Spark-shell -–packages graphframes:graphframes:0.6.0-spark2.3-s_2.11
 
 
 
-**_`2.Run below command for Pyspark`_**
+**_`2.Run below command for Pyspark if we successfully installed jar files or not`_**
 
 
 Pyspark --packages  graphframes:graphframes:0.7.0-spark2.4-s_2.11
@@ -34,14 +30,14 @@ _We can get the scala version when we run : spark-shell command_
 ![](https://raw.githubusercontent.com/DharaniMuli/BigDataProgramming/master/Module_2/ICP_5/Images/6.PNG)
 
 
-**_`3. I updated my build.sbt file with scala version and graphframes`_**
+**_`3.Updated my build.sbt file with scala version and graphframes`_**
 
 ![](https://raw.githubusercontent.com/DharaniMuli/BigDataProgramming/master/Module_2/ICP_5/Images/7.PNG)
 
 
 **_`4. Loaded given data, created data frames and executed few commands:`_**
 
-## Part-1
+## Code Screenshots
 _1. Import the data set as a csv file and create data frames directly on import than create graph out of the data frame created._
 
 
@@ -100,8 +96,7 @@ _**## Outputs:**_
 
 ## My Learning Outcomes
 
-In todays's ICP I learned a new concept "graph frames" in spark. Basic commands on creation of data frames.
-
+Today's ICP helped me to get the basic understanding of Graphframes and performed few commands on the graphs.
 
 ## References:
 * https://umkc.app.box.com/s/1drojp9ndqhlpee0gdvuvwuygk8phdyb
