@@ -11,25 +11,6 @@ Spark-shell -–packages graphframes:graphframes:0.6.0-spark2.3-s_2.11
 
 ![](https://raw.githubusercontent.com/DharaniMuli/BigDataProgramming/master/Module_2/ICP_5/Images/2.PNG)
 
-
-
-**_`2.Run below command for Pyspark if we successfully installed jar files or not`_**
-
-
-Pyspark --packages  graphframes:graphframes:0.7.0-spark2.4-s_2.11
-
-![](https://raw.githubusercontent.com/DharaniMuli/BigDataProgramming/master/Module_2/ICP_5/Images/3.PNG)
-
-![](https://raw.githubusercontent.com/DharaniMuli/BigDataProgramming/master/Module_2/ICP_5/Images/4.PNG)
-
-
-![](https://raw.githubusercontent.com/DharaniMuli/BigDataProgramming/master/Module_2/ICP_5/Images/5.PNG)
-
-_We can get the scala version when we run : spark-shell command_
-
-![](https://raw.githubusercontent.com/DharaniMuli/BigDataProgramming/master/Module_2/ICP_5/Images/6.PNG)
-
-
 **_`3.Updated my build.sbt file with scala version and graphframes`_**
 
 ![](https://raw.githubusercontent.com/DharaniMuli/BigDataProgramming/master/Module_2/ICP_5/Images/7.PNG)
