@@ -69,7 +69,7 @@ _5.Vertex in-Degree and out-Degree._
 ![](https://github.com/DharaniMuli/BigDataProgramming/blob/master/Module_2/ICP_5/Images/query/3.PNG)
 
 
-_7.Apply the motif findings._
+_6.Apply the motif findings._
 
 ![](https://github.com/DharaniMuli/BigDataProgramming/blob/master/Module_2/ICP_5/Images/query/7.PNG)
 
@@ -83,18 +83,29 @@ _**## Outputs:**_
 
 ![](https://raw.githubusercontent.com/DharaniMuli/BigDataProgramming/master/Module_2/ICP_5/Images/r3.PNG)
 
+![](https://raw.githubusercontent.com/DharaniMuli/BigDataProgramming/master/Module_2/ICP_5/Images/r4.PNG)
+
+![](https://raw.githubusercontent.com/DharaniMuli/BigDataProgramming/master/Module_2/ICP_5/Images/indegree.PNG)
+
+![](https://raw.githubusercontent.com/DharaniMuli/BigDataProgramming/master/Module_2/ICP_5/Images/outdegree.PNG)
+
+
 ## _**Bonus**_
 
 ![](https://github.com/DharaniMuli/BigDataProgramming/blob/master/Module_2/ICP_5/Images/query/4.PNG)
 
+![](https://raw.githubusercontent.com/DharaniMuli/BigDataProgramming/master/Module_2/ICP_5/Images/bonus1.PNG)
+![](https://raw.githubusercontent.com/DharaniMuli/BigDataProgramming/master/Module_2/ICP_5/Images/bonus2.PNG)
+
+
 ## My Learning Outcomes
 
-In todays's ICP I learned a new concept "graphframes" in spark. Basic commands on creation of data frames.
+In todays's ICP I learned a new concept "graph frames" in spark. Basic commands on creation of data frames.
+
 
 ## References:
 * https://umkc.app.box.com/s/1drojp9ndqhlpee0gdvuvwuygk8phdyb
 * https://spark.apache.org/docs/latest/graphx-programming-guide.html
-*http://www.sparktutorials.net/Analyzing+Flight+Data%3A+A+Gentle+Introduction+to+GraphX+in+Sparkhttp://www.sparktutorials.net/Analyzing+Flight+Data%3A+A+Gentle+Introduction+to+GraphX+in+Spark
 * https://mapr.com/blog/how-get-started-using-apache-spark-graphx-scala/
 * https://www.edureka.co/blog/spark-graphx/
 * https://graphframes.github.io/user-guide.html
