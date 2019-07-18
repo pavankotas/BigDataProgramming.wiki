@@ -1,38 +1,38 @@
 # In Class Programming 6 for Module_2
 
-**_`1.Import the dataset as a csv file and create data frames directly on import than create graph out of the data frame created. .`_**
+**1.Import the dataset as a csv file and create data frames directly on import than create graph out of the data frame created.**
 
 ![](https://raw.githubusercontent.com/DharaniMuli/BigDataProgramming/master/Module_2/ICP_6/Images/load.PNG)
 
-**_`2. Triangle Count on the loaded data.`_**
+**2. Triangle Count on the loaded data.**
 
 ![](https://raw.githubusercontent.com/DharaniMuli/BigDataProgramming/master/Module_2/ICP_6/Images/trianglecode.PNG)
 
 
-**_`3.Find Shortest Paths w.r.t. Landmarks`_**
+**3.Find Shortest Paths w.r.t. Landmarks**
 
 
 ![](https://raw.githubusercontent.com/DharaniMuli/BigDataProgramming/master/Module_2/ICP_6/Images/load.PNG)
 
 
-**_`4.Apply Page Rank algorithm on the dataset. `_**
+**4.Apply Page Rank algorithm on the dataset.**
 
 ![](https://raw.githubusercontent.com/DharaniMuli/BigDataProgramming/master/Module_2/ICP_6/Images/pageranking.PNG)
 
 
-**_`5. Save graphs generated to a file:`_**
+**5. Save graphs generated to a file:**
 
 ![](https://raw.githubusercontent.com/DharaniMuli/BigDataProgramming/master/Module_2/ICP_6/Images/savecode.PNG)
 
 
-## _**Bonus: Apply BFS algorithm**_ 
+**Bonus: Apply BFS algorithm**
 
 **Input:**
 
 ![](https://raw.githubusercontent.com/DharaniMuli/BigDataProgramming/master/Module_2/ICP_6/Images/bfscode.PNG)
 
 
-**Outputs:**
+## **Outputs:**
 
 ![](https://raw.githubusercontent.com/DharaniMuli/BigDataProgramming/master/Module_2/ICP_6/Images/load.PNG)
 
