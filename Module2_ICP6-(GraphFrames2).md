@@ -12,7 +12,7 @@
 **3.Find Shortest Paths w.r.t. Landmarks**
 
 
-![](https://raw.githubusercontent.com/DharaniMuli/BigDataProgramming/master/Module_2/ICP_6/Images/load.PNG)
+![](https://raw.githubusercontent.com/DharaniMuli/BigDataProgramming/master/Module_2/ICP_6/Images/shortestcode.PNG)
 
 
 **4.Apply Page Rank algorithm on the dataset.**
@@ -34,15 +34,16 @@
 
 ## **Outputs:**
 
-![](https://raw.githubusercontent.com/DharaniMuli/BigDataProgramming/master/Module_2/ICP_6/Images/load.PNG)
+![](https://raw.githubusercontent.com/DharaniMuli/BigDataProgramming/master/Module_2/ICP_6/Images/Triangle.PNG)
 
-![](https://raw.githubusercontent.com/DharaniMuli/BigDataProgramming/master/Module_2/ICP_6/Images/load.PNG)
+![](https://raw.githubusercontent.com/DharaniMuli/BigDataProgramming/master/Module_2/ICP_6/Images/shortestresult.PNG)
 
 ![](https://raw.githubusercontent.com/DharaniMuli/BigDataProgramming/master/Module_2/ICP_6/Images/pagerankingresult.PNG)
 
 ![](https://raw.githubusercontent.com/DharaniMuli/BigDataProgramming/master/Module_2/ICP_6/Images/Save.PNG)
 
-![](https://raw.githubusercontent.com/DharaniMuli/BigDataProgramming/master/Module_2/ICP_6/Images/Triangle.PNG)
+![](https://raw.githubusercontent.com/DharaniMuli/BigDataProgramming/master/Module_2/ICP_6/Images/bfsresult.PNG)
+
 
 
 ## My Learning Outcomes
